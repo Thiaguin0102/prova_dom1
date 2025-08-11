@@ -1,0 +1,23 @@
+.concluir{
+    margin-top: 5px;
+    width: 70px;
+    height: 20px;
+    text-align: center;
+    margin-left: 10px;
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+}
+.apagar{
+    margin-top: 5px;
+    margin-left: 5px;
+    text-align: center;
+    width: 70px;
+    height: 20px;
+    background-color: red;
+    color: white;
+    border-radius: 10px;
+}
+li{
+    font-size: 20px;
+}
